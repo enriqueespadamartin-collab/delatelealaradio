@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De Late la Radio | Sintoniza la Verdad</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #ff3e3e; /* Rojo radio/alerta */
+            --bg: #0f0f0f;      /* Negro profundo */
+            --text: #ffffff;
+            --accent: #2ecc71;  /* Verde "ON AIR" */
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            margin: 0;
+            background: linear-gradient(to bottom, #fff, #888);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            background: rgba(46, 204, 113, 0.1);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            border: 1px solid var(--accent);
+            margin-top: 10px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .pulse {
+            width: 10px;
+            height: 10px;
+            background: var(--accent);
+            border-radius: 50%;
+            animation: pulse-animation 2s infinite;
+        }
+
+        @keyframes pulse-animation {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(46, 204, 113, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); }
+        }
+
+        .container {
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .hero-text {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-bottom: 40px;
+        }
+
+        .links-container {
+            display: grid;
+            gap: 15px;
+        }
+
+        .link-card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: 1px solid #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .link-card:hover {
+            background: #252525;
+            border-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .link-card.main {
+            background: var(--primary);
+            border: none;
+        }
+
+        .link-card.main:hover {
+            background: #e63535;
+        }
+
+        footer {
+            padding: 40px;
+            font-size: 0.8rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">DE LATE LA RADIO</h1>
+        <div class="status">
+            <div class="pulse"></div> EN DIRECTO / PRÓXIMAMENTE
+        </div>
+    </header>
+
+    <div class="container">
+        <p class="hero-text">Análisis, salseo y toda la actualidad de Supervivientes 2026 sin filtros.</p>
+        
+        <div class="links-container">
+            <a href="https://youtube.com/@TU_CANAL" class="link-card main">
+                📺 ÚLTIMO VÍDEO EN YOUTUBE
+            </a>
+            <a href="https://tiktok.com/@TU_USER" class="link-card">
+                🎵 SÍGUENOS EN TIKTOK
+            </a>
+            <a href="https://x.com/TU_USER" class="link-card">
+                🐦 ÚLTIMA HORA EN X
+            </a>
+            <a href="mailto:contacto@delateelalaradio.es" class="link-card">
+                ✉️ CONTACTO / COLABORACIONES
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 De Late la Radio - Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
